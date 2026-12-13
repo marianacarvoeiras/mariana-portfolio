@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Luna — Mariana Carvoeiras</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="project-page luna-page">
+
+  <!-- HEADER -->
+
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      Mariana Carvoeiras
+    </a>
+
+    <nav class="main-nav">
+      <a href="work.html">Work</a>
+      <a href="about.html">Who am I?</a>
+      <a href="contact.html">Say hi!</a>
+    </nav>
+
+    <a href="mailto:hi.marianacarvoeiras@gmail.com"
+       class="swallow"
+       aria-label="Send me an email">
+      <img src="./images:/swallow.svg" alt="">
+    </a>
+  </header>
+
+  <!-- PROJECT INFORMATION -->
+
+  <aside class="project-side project-side-left">
+    <div class="project-side-title">Luna</div>
+    <div class="project-side-meta">2025</div>
+  </aside>
+
+  <aside class="project-side project-side-right">
+    <div class="project-side-title">Editorial</div>
+    <div class="project-side-meta">Videography</div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+
+  <main class="project-main luna-main">
+
+    <!-- INTRODUCTION -->
+
+    <section class="project-introduction">
+
+      <div class="project-description">
+
+        <p>
+          The moon and its cycles have long been linked to the
+          human body, and specifically to the feminine, echoing
+          a roughly 28-day rhythm. Its symbolic gender has never
+          been fixed: in Greco-Roman mythology it takes the
+          form of Selene, set against a male sun, yet that
+          assignment stays open to doubt, closer to fluid
+          than fixed.
+        </p>
+
+        <p>
+          Luna works from that ambiguity, building a visual
+          relationship between the moon and the woman as an
+          empowered, assertive presence, one that holds power
+          without losing elegance or delicacy.
+        </p>
+
+        <p>
+          The project unfolds across a physical publication
+          and a video, filmed using projections and focused
+          light sources to build its interplay of light and
+          shadow. Original texts, written for the project,
+          sit alongside a curated selection of poems and
+          lyrics about the moon spanning two centuries,
+          from Shelley and Sappho to Emily Dickinson
+          and Glen Campbell, tracing how the same symbol
+          has shifted and repeated across time.
+        </p>
+
+        <p>
+          The publication itself has no page numbers:
+          instead, the book moves through the moon's phases,
+          each spread marking a stage in the cycle rather
+          than a page count. At its midpoint, a quick
+          flip-through sequence turns the stills into motion,
+          echoing the same interplay of light and shadow
+          explored in the video.
+        </p>
+
+      </div>
+
+      <div class="project-credit">
+        Created with Laura Costa, Laura Gageiro and Maria Francisca, at FBAUL.
+      </div>
+
+    </section>
+
+    <!-- L1 -->
+    <div class="luna-image luna-image-1">
+      <img src="./images:/l1.jpg"
+           alt="Luna publication, first image">
+    </div>
+
+    <!-- L2 + L3 -->
+    <section class="luna-row-1">
+
+      <div class="luna-image luna-image-2">
+        <img src="./images:/l2.jpg"
+             alt="Luna publication cover">
+      </div>
+
+      <div class="luna-image luna-image-3">
+        <img src="./images:/l3.jpg"
+             alt="Luna publication detail">
+      </div>
+
+    </section>
+
+    <!-- L4 -->
+    <div class="luna-image luna-image-4">
+      <img src="./images:/l4.jpg"
+           alt="Luna, photography and movement">
+    </div>
+
+    <!-- L5 -->
+    <div class="luna-image luna-image-5">
+      <img src="./images:/l5.jpg"
+           alt="Luna publication interior">
+    </div>
+
+    <!-- L6 -->
+    <div class="luna-image luna-image-6">
+      <img src="./images:/l6.jpg"
+           alt="Luna photographic project">
+    </div>
+
+    <!-- FLIPBOOK -->
+
+    <section class="book-flip luna-book-section"
+             aria-label="Luna publication preview">
+
+      <button class="book-flip-arrow book-flip-prev luna-prev"
+              type="button"
+              aria-label="Previous page">&lt;</button>
+
+      <div class="flipbook"
+           id="luna-flipbook"
+           tabindex="0"
+           aria-label="Luna interactive publication">
+
+        <div class="hard">
+          <img src="./images:/lp1.png" alt="Luna cover">
+        </div>
+
+        <div><img src="./images:/lp2.png" alt="Page 2"></div>
+        <div><img src="./images:/lp3.png" alt="Page 3"></div>
+        <div><img src="./images:/lp4.png" alt="Page 4"></div>
+        <div><img src="./images:/lp5.png" alt="Page 5"></div>
+        <div><img src="./images:/lp6.png" alt="Page 6"></div>
+        <div><img src="./images:/lp7.png" alt="Page 7"></div>
+        <div><img src="./images:/lp8.png" alt="Page 8"></div>
+        <div><img src="./images:/lp9.png" alt="Page 9"></div>
+        <div><img src="./images:/lp10.png" alt="Page 10"></div>
+        <div><img src="./images:/lp11.png" alt="Page 11"></div>
+        <div><img src="./images:/lp12.png" alt="Page 12"></div>
+        <div><img src="./images:/lp13.png" alt="Page 13"></div>
+
+        <div class="hard">
+          <img src="./images:/lp14.png" alt="Luna back cover">
+        </div>
+
+      </div>
+
+      <button class="book-flip-arrow book-flip-next luna-next"
+              type="button"
+              aria-label="Next page">&gt;</button>
+
+              <div class="book-flip-caption luna-book-caption">
+                Have a little sneak peak
+              </div>
+
+    </section>
+
+    <!-- L7 — VIDEO -->
+
+    <section class="luna-video-section"
+             aria-label="Luna video project">
+
+      <div class="luna-video-shell"
+           id="luna-video-shell">
+
+        <video id="luna-video"
+               src="./images:/l7.mp4"
+               preload="metadata"
+               playsinline
+               muted>
+        </video>
+
+        
+<div class="luna-video-controls">
+
+    <!-- PLAY / PAUSE -->
+    <button
+      id="luna-play"
+      type="button"
+      data-state="paused"
+      aria-label="Play video"
+      title="Play / Pause">
+  
+      <svg class="luna-icon luna-icon-play"
+           viewBox="0 0 24 24"
+           fill="none"
+           stroke="currentColor"
+           stroke-width="1.7"
+           stroke-linecap="round"
+           stroke-linejoin="round"
+           aria-hidden="true">
+        <polygon points="6 3 20 12 6 21 6 3"/>
+      </svg>
+  
+      <svg class="luna-icon luna-icon-pause"
+           viewBox="0 0 24 24"
+           fill="none"
+           stroke="currentColor"
+           stroke-width="1.7"
+           stroke-linecap="round"
+           aria-hidden="true">
+        <line x1="8" y1="4" x2="8" y2="20"/>
+        <line x1="16" y1="4" x2="16" y2="20"/>
+      </svg>
+    </button>
+  
+    <!-- MUTE / UNMUTE -->
+    <button
+      id="luna-mute"
+      type="button"
+      data-state="muted"
+      aria-label="Enable sound"
+      title="Mute / Unmute">
+  
+      <svg class="luna-icon luna-icon-muted"
+           viewBox="0 0 24 24"
+           fill="none"
+           stroke="currentColor"
+           stroke-width="1.7"
+           stroke-linecap="round"
+           stroke-linejoin="round"
+           aria-hidden="true">
+        <path d="M11 5 6 9H3v6h3l5 4V5Z"/>
+        <line x1="16" y1="9" x2="22" y2="15"/>
+        <line x1="22" y1="9" x2="16" y2="15"/>
+      </svg>
+  
+      <svg class="luna-icon luna-icon-unmuted"
+           viewBox="0 0 24 24"
+           fill="none"
+           stroke="currentColor"
+           stroke-width="1.7"
+           stroke-linecap="round"
+           stroke-linejoin="round"
+           aria-hidden="true">
+        <path d="M11 5 6 9H3v6h3l5 4V5Z"/>
+        <path d="M15.5 8.5a5 5 0 0 1 0 7"/>
+        <path d="M18.5 5.5a9 9 0 0 1 0 13"/>
+      </svg>
+    </button>
+  
+    <!-- EXPAND / CLOSE -->
+    <button
+      id="luna-expand"
+      type="button"
+      data-state="closed"
+      aria-label="Expand video"
+      aria-pressed="false"
+      title="Expand / Close">
+  
+      <svg class="luna-icon luna-icon-expand"
+           viewBox="0 0 24 24"
+           fill="none"
+           stroke="currentColor"
+           stroke-width="1.7"
+           stroke-linecap="round"
+           stroke-linejoin="round"
+           aria-hidden="true">
+        <path d="M8 3H3v5"/>
+        <path d="M3 3l7 7"/>
+        <path d="M16 21h5v-5"/>
+        <path d="M21 21l-7-7"/>
+      </svg>
+  
+      <svg class="luna-icon luna-icon-collapse"
+           viewBox="0 0 24 24"
+           fill="none"
+           stroke="currentColor"
+           stroke-width="1.7"
+           stroke-linecap="round"
+           stroke-linejoin="round"
+           aria-hidden="true">
+        <path d="M9 3v6H3"/>
+        <path d="M3 3l6 6"/>
+        <path d="M15 21v-6h6"/>
+        <path d="M21 21l-6-6"/>
+      </svg>
+    </button>
+  
+  </div>
+  
+      </div>
+
+      <div class="luna-video-caption">
+        Video<span class="luna-muted"> - Luna</span>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer class="work-footer">
+    <div class="footer-credit">
+      designed and coded by mariana carvoeiras
+    </div>
+
+    <div class="footer-links">
+      <a href="mailto:hi.marianacarvoeiras@gmail.com">
+        email
+      </a>
+
+      <a href="#">cv</a>
+      <a href="#">linkedin</a>
+    </div>
+  </footer>
+
+  <!-- VIDEO BACKDROP -->
+
+  <div class="luna-video-backdrop"
+       id="luna-video-backdrop"
+       aria-hidden="true"></div>
+
+  <!-- SCRIPTS: same libraries as Atemporal -->
+
+  <script src="./jquery.js"></script>
+  <script src="./turn.js"></script>
+  <script src="./script.js"></script>
+
+</body>
+</html>
