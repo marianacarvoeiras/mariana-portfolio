@@ -7319,5 +7319,44 @@ body.about-page {
    ========================================== */
 
 
+/* ==========================================
+   MOBILE — FIXED PAGES
+   ========================================== */
 
+   @media (max-width: 600px) {
+
+    /* HOME */
+    body:not(.work-page):not(.project-page):not(.about-page):not(.contact-page) {
+        overflow: hidden;
+        width: 100%;
+    }
+
+    .home-content {
+        width: 100%;
+        height: 100vh;
+        height: 100dvh;
+        overflow: hidden;
+    }
+
+    .hero-video {
+        width: 100%;
+        min-width: 0;
+        overflow: hidden;
+    }
+
+    .hero-image {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* SAY HI */
+    .contact-page {
+        width: 100%;
+        height: 100dvh;
+        overflow: hidden;
+    }
+
+}
 
