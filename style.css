@@ -7446,3 +7446,20 @@ body.about-page {
   }
 
 }
+
+/* HOME — MOBILE CAPTION SPACING */
+
+@media (max-width: 640px) {
+
+  body.home-page .home-caption {
+    flex: 0 0 68px;
+    height: 68px;
+    padding: 17px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    text-align: center;
+  }
+
+}
