@@ -7409,14 +7409,16 @@ body.about-page {
     }
   
     body.home-page .home-caption {
-      font-size: 10px;
-      line-height: 1.2;
-      overflow: hidden;
-      transform: translateY(5px);
+        font-size: 10px;
+        line-height: 1.2;
+        overflow: hidden;
+        position: relative;
+        top: 8px;
+    }
 
     }
   
-  }
+  
 
 /* HOME — HEADER VISIBLE ON MOBILE */
 
