@@ -7409,12 +7409,22 @@ body.about-page {
     }
   
     body.home-page .home-caption {
-        font-size: 10px;
-        line-height: 1.2;
-        overflow: hidden;
-        position: relative;
-        top: 8px;
-    }
+      width: 100%;
+      padding: 0 17px;
+      box-sizing: border-box;
+  
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+  
+      font-size: 10px;
+      line-height: 1.2;
+  
+      overflow: hidden;
+      position: relative;
+      top: 8px;
+  }
 
     }
   
