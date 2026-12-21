@@ -7360,3 +7360,63 @@ body.about-page {
 
 }
 
+
+/* ==========================================
+   HOME — MOBILE FIX
+   ========================================== */
+
+   @media (max-width: 640px) {
+
+    html:has(body.home-page) {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+  
+    body.home-page {
+      width: 100%;
+      height: 100vh;
+      height: 100dvh;
+      overflow: hidden;
+      position: fixed;
+      inset: 0;
+    }
+  
+    body.home-page .home-content {
+      width: 100%;
+      height: 100vh;
+      height: 100dvh;
+      max-height: 100dvh;
+      padding-top: 34px;
+      overflow: hidden;
+    }
+  
+    body.home-page .hero-video {
+      width: 100%;
+      min-width: 0;
+      min-height: 0;
+      flex: 1 1 auto;
+      overflow: hidden;
+    }
+  
+    body.home-page .hero-image {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  
+    body.home-page .home-caption {
+      width: 100%;
+      min-width: 0;
+      flex: 0 0 34px;
+      height: 34px;
+      padding: 0 17px;
+      box-sizing: border-box;
+      text-align: center;
+      justify-content: center;
+      line-height: 1.3;
+    }
+  
+  }
+
