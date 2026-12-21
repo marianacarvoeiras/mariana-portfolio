@@ -7472,3 +7472,8 @@ body.about-page {
   }
 
 }
+
+/* HEADER BACKGROUND TEST */
+body.home-page .site-header {
+  background: yellow !important;
+}
