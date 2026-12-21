@@ -7409,23 +7409,12 @@ body.about-page {
     }
   
     body.home-page .home-caption {
-      flex: 0 0 34px;
-      height: 34px;
-      min-height: 34px;
-      max-height: 34px;
-      width: 100%;
-      margin: 0;
-      padding: 0 17px;
-      box-sizing: border-box;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
       font-size: 10px;
       line-height: 1.2;
       overflow: hidden;
+      transform: translateY(5px);
 
-  }
+    }
   
   }
 
