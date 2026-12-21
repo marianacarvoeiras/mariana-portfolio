@@ -7466,3 +7466,39 @@ body.about-page {
 }
 
 }
+
+/* HOME — MOBILE: IMAGE AND CAPTION ALIGNMENT */
+
+@media (max-width: 640px) {
+
+  body.home-page .home-content {
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    padding-top: 34px;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  body.home-page .hero-video {
+    flex: 1 1 0;
+    min-height: 0;
+  }
+
+  body.home-page .home-caption {
+    flex: 0 0 34px;
+    height: 34px;
+    min-height: 34px;
+    padding: 0 17px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 9px;
+    line-height: 1.2;
+    white-space: normal;
+    overflow: visible;
+    text-align: center;
+  }
+
+}
